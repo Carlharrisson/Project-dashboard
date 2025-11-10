@@ -1,0 +1,249 @@
+/* Design System - Color Palette, Typography, and Spacing */
+
+:root {
+  /* ===== COLOR SYSTEM ===== */
+
+  /* Base Colors */
+  --color-white: #ffffff;
+  --color-black: #08090a;
+  --color-primary: #0066ff;
+  --color-gray-light: #f7f8f8;
+  --color-gray-mid: #8a8f98;
+
+  /* Functional Gray Scale (Generated from base colors) */
+  --color-gray-50: #f7f8f8;
+  --color-gray-100: #f0f1f2;
+  --color-gray-200: #e5e6e8;
+  --color-gray-300: #d1d3d7;
+  --color-gray-400: #8a8f98;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #08090a;
+
+  /* Primary Accent (Brand Color) */
+  --color-primary-light: #4da3ff;
+  --color-primary-hover: #0052cc;
+  --color-primary-dark: #0047b3;
+
+  /* Semantic Colors */
+  --color-success: #10b981;
+  --color-success-hover: #059669;
+  --color-success-light: #d1fae5;
+
+  --color-warning: #f59e0b;
+  --color-warning-hover: #d97706;
+  --color-warning-light: #fef3c7;
+
+  --color-error: #ef4444;
+  --color-error-hover: #dc2626;
+  --color-error-light: #fee2e2;
+
+  /* Surface Colors */
+  --color-surface-elevated: #ffffff;
+  --color-surface-base: #f7f8f8;
+  --color-surface-sunken: #e5e6e8;
+
+  /* Border Colors */
+  --color-border-default: #e5e6e8;
+  --color-border-hover: #d1d3d7;
+  --color-border-focus: #0066ff;
+
+  /* ===== TYPOGRAPHY ===== */
+
+  /* Font Families */
+  --font-sans: var(--font-geist-sans), -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), "SF Mono", Monaco, Consolas, monospace;
+
+  /* Font Sizes & Line Heights */
+  /* Display */
+  --text-display-size: 32px;
+  --text-display-line: 40px;
+  --text-display-weight: 600;
+  --text-display-spacing: -0.02em;
+
+  /* Heading 1 */
+  --text-h1-size: 24px;
+  --text-h1-line: 32px;
+  --text-h1-weight: 600;
+  --text-h1-spacing: -0.02em;
+
+  /* Heading 2 */
+  --text-h2-size: 20px;
+  --text-h2-line: 28px;
+  --text-h2-weight: 600;
+  --text-h2-spacing: -0.015em;
+
+  /* Heading 3 */
+  --text-h3-size: 16px;
+  --text-h3-line: 24px;
+  --text-h3-weight: 600;
+  --text-h3-spacing: -0.01em;
+
+  /* Body */
+  --text-body-size: 15px;
+  --text-body-line: 24px;
+  --text-body-weight: 400;
+  --text-body-spacing: -0.01em;
+
+  /* Caption */
+  --text-caption-size: 13px;
+  --text-caption-line: 20px;
+  --text-caption-weight: 400;
+  --text-caption-spacing: -0.01em;
+
+  /* Small */
+  --text-small-size: 11px;
+  --text-small-line: 16px;
+  --text-small-weight: 500;
+  --text-small-spacing: 0em;
+
+  /* ===== SPACING SYSTEM ===== */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+
+  /* ===== SHADOWS ===== */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.1), 0 10px 10px rgba(0, 0, 0, 0.04);
+
+  /* ===== BORDER RADIUS ===== */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ===== TRANSITIONS ===== */
+  --transition-fast: 150ms cubic-bezier(0.25, 0.1, 0.25, 1);
+  --transition-base: 250ms cubic-bezier(0.25, 0.1, 0.25, 1);
+  --transition-slow: 350ms cubic-bezier(0.25, 0.1, 0.25, 1);
+
+  /* ===== Z-INDEX SYSTEM ===== */
+  --z-base: 0;
+  --z-dropdown: 1000;
+  --z-sticky: 1100;
+  --z-fixed: 1200;
+  --z-modal-backdrop: 1300;
+  --z-modal: 1400;
+  --z-popover: 1500;
+  --z-tooltip: 1600;
+}
+
+/* ===== DARK MODE ===== */
+html[data-theme="dark"] {
+  /* Base Colors */
+  --color-white: #08090a;
+  --color-black: #ffffff;
+  --color-primary: #0066ff;
+  --color-gray-light: #1a1b1d;
+  --color-gray-mid: #8a8f98;
+
+  /* Inverted Gray Scale */
+  --color-gray-50: #1a1b1d;
+  --color-gray-100: #252629;
+  --color-gray-200: #3a3c40;
+  --color-gray-300: #4b4e53;
+  --color-gray-400: #8a8f98;
+  --color-gray-500: #a5a9b3;
+  --color-gray-600: #c5c8cf;
+  --color-gray-700: #d8dade;
+  --color-gray-800: #e8eaec;
+  --color-gray-900: #f7f8f8;
+
+  /* Primary Accent (Brighter for dark mode) */
+  --color-primary-light: #66a3ff;
+  --color-primary-hover: #3385ff;
+  --color-primary-dark: #0052cc;
+
+  /* Semantic Colors - Adjusted for dark mode */
+  --color-success: #22c55e;
+  --color-success-hover: #4ade80;
+  --color-success-light: #14532d;
+
+  --color-warning: #fbbf24;
+  --color-warning-hover: #fcd34d;
+  --color-warning-light: #78350f;
+
+  --color-error: #f87171;
+  --color-error-hover: #fca5a5;
+  --color-error-light: #7f1d1d;
+
+  /* Surface Colors */
+  --color-surface-elevated: #1a1b1d;
+  --color-surface-base: #08090a;
+  --color-surface-sunken: #000000;
+
+  /* Border Colors */
+  --color-border-default: #3a3c40;
+  --color-border-hover: #4b4e53;
+  --color-border-focus: #0066ff;
+}
+
+/* ===== TYPOGRAPHY CLASSES ===== */
+.text-display {
+  font-family: var(--font-sans);
+  font-size: var(--text-display-size);
+  line-height: var(--text-display-line);
+  font-weight: var(--text-display-weight);
+  letter-spacing: var(--text-display-spacing);
+}
+
+.text-h1 {
+  font-family: var(--font-sans);
+  font-size: var(--text-h1-size);
+  line-height: var(--text-h1-line);
+  font-weight: var(--text-h1-weight);
+  letter-spacing: var(--text-h1-spacing);
+}
+
+.text-h2 {
+  font-family: var(--font-sans);
+  font-size: var(--text-h2-size);
+  line-height: var(--text-h2-line);
+  font-weight: var(--text-h2-weight);
+  letter-spacing: var(--text-h2-spacing);
+}
+
+.text-h3 {
+  font-family: var(--font-sans);
+  font-size: var(--text-h3-size);
+  line-height: var(--text-h3-line);
+  font-weight: var(--text-h3-weight);
+  letter-spacing: var(--text-h3-spacing);
+}
+
+.text-body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  font-weight: var(--text-body-weight);
+  letter-spacing: var(--text-body-spacing);
+}
+
+.text-caption {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption-size);
+  line-height: var(--text-caption-line);
+  font-weight: var(--text-caption-weight);
+  letter-spacing: var(--text-caption-spacing);
+}
+
+.text-small {
+  font-family: var(--font-sans);
+  font-size: var(--text-small-size);
+  line-height: var(--text-small-line);
+  font-weight: var(--text-small-weight);
+  letter-spacing: var(--text-small-spacing);
+}

@@ -1,0 +1,242 @@
+/* Dark Mode Utility Classes - Updated for New Color System */
+
+/* 
+  Color System:
+  - Primary: #0066ff
+  - Black: #08090a
+  - Gray Mid: #8a8f98
+  - Gray Light: #f7f8f8
+  - White: #ffffff
+*/
+
+html[data-theme="dark"] {
+  /* Override white backgrounds */
+  .bg-white {
+    background-color: #08090a !important;
+  }
+
+  /* Override light gray backgrounds */
+  .bg-\[\#f7f8f8\],
+  .hover\:bg-\[\#f7f8f8\]:hover {
+    background-color: #1a1b1d !important;
+  }
+
+  .bg-\[\#f0f1f2\],
+  .hover\:bg-\[\#f0f1f2\]:hover {
+    background-color: #252629 !important;
+  }
+
+  .bg-\[\#e5e6e8\],
+  .bg-\[\#e5e5e5\] {
+    background-color: #3a3c40 !important;
+  }
+
+  /* Override black/dark backgrounds - invert to white */
+  .bg-\[\#08090a\] {
+    background-color: #08090a !important;
+  }
+
+  /* Override text colors - black to white */
+  .text-\[\#08090a\],
+  .hover\:text-\[\#08090a\]:hover {
+    color: #ffffff !important;
+  }
+
+  /* Override text colors - grays to appropriate dark mode values */
+  .text-\[\#8a8f98\] {
+    color: #a5a9b3 !important;
+  }
+
+  .text-\[\#6b7280\],
+  .hover\:text-\[\#6b7280\]:hover {
+    color: #c5c8cf !important;
+  }
+
+  .text-\[\#d1d3d7\] {
+    color: #4b4e53 !important;
+  }
+
+  .text-white {
+    color: #08090a !important;
+  }
+
+  /* Override border colors */
+  .border-\[\#e5e5e5\],
+  .border-\[\#e5e6e8\] {
+    border-color: #3a3c40 !important;
+  }
+
+  .border-\[\#d4d4d4\],
+  .border-\[\#d1d3d7\] {
+    border-color: #4b4e53 !important;
+  }
+
+  .border-white {
+    border-color: #08090a !important;
+  }
+
+  /* Override hover background states */
+  .hover\:bg-\[\#fafafa\]:hover,
+  .hover\:bg-\[\#f7f8f8\]:hover {
+    background-color: #1a1b1d !important;
+  }
+
+  .hover\:bg-\[\#f5f5f5\]:hover,
+  .hover\:bg-\[\#f0f1f2\]:hover {
+    background-color: #252629 !important;
+  }
+
+  .hover\:bg-\[\#262626\]:hover {
+    background-color: #e8eaec !important;
+  }
+
+  /* Override hover text states */
+  .hover\:text-\[\#0a0a0a\]:hover,
+  .hover\:text-\[\#08090a\]:hover {
+    color: #ffffff !important;
+  }
+
+  .hover\:text-\[\#525252\]:hover {
+    color: #c5c8cf !important;
+  }
+
+  /* Override hover border states */
+  .hover\:border-\[\#d4d4d4\]:hover,
+  .hover\:border-\[\#d1d3d7\]:hover {
+    border-color: #4b4e53 !important;
+  }
+
+  /* Ring colors */
+  .ring-\[\#e5e5e5\],
+  .ring-\[\#e5e6e8\] {
+    --tw-ring-color: #3a3c40 !important;
+  }
+
+  /* Shadow adjustments for dark mode */
+  .shadow-sm {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5) !important;
+  }
+
+  .shadow-lg {
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.7), 0 4px 6px rgba(0, 0, 0, 0.5) !important;
+  }
+
+  .shadow-2xl {
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8) !important;
+  }
+
+  /* Placeholder colors */
+  .placeholder\:text-\[\#a3a3a3\]::placeholder,
+  .placeholder\:text-\[\#8a8f98\]::placeholder {
+    color: #8a8f98 !important;
+  }
+
+  /* Divide colors - Fixed specificity */
+  .divide-y > :not([hidden]) ~ :not([hidden]) {
+    border-top-color: #3a3c40 !important;
+  }
+  
+  .divide-\[\#e5e5e5\] > * + *,
+  .divide-\[\#e5e6e8\] > * + * {
+    border-top-color: #3a3c40 !important;
+    border-color: #3a3c40 !important;
+  }
+
+  /* Semantic colors - adjusted for dark mode */
+  .text-\[\#EF4444\] {
+    color: #f87171 !important;
+  }
+
+  .bg-\[\#EF4444\] {
+    background-color: #f87171 !important;
+  }
+
+  .hover\:bg-\[\#FEE2E2\]:hover {
+    background-color: #7f1d1d !important;
+  }
+
+  /* Primary colors - keep brand color consistent */
+  /* Primary brand color overrides */
+  .bg-\[\#0066ff\] {
+    background-color: var(--color-primary) !important;
+  }
+
+  .hover\:bg-\[\#0052cc\]:hover {
+    background-color: var(--color-primary-hover) !important;
+  }
+
+  .text-\[\#0066ff\] {
+    color: var(--color-primary) !important;
+  }
+
+  .border-\[\#0066ff\] {
+    border-color: var(--color-primary) !important;
+  }
+
+  /* Fix search palette/modal backgrounds */
+  .bg-white.rounded-xl {
+    background-color: #1a1b1d !important;
+  }
+
+  /* Fix button text in modals/dropdowns */
+  button .text-\[\#08090a\],
+  button.text-\[\#08090a\] {
+    color: #ffffff !important;
+  }
+
+  /* Fix TopNav button text (primary blue button) */
+  button.bg-\[\#0066ff\] {
+    color: #ffffff !important;
+  }
+
+  /* Ensure ring colors are updated */
+  .ring-\[\#e5e6e8\] {
+    --tw-ring-color: #3a3c40 !important;
+  }
+
+  /* Fix command kbd backgrounds in search palette */
+  .bg-\[\#f0f1f2\].rounded {
+    background-color: #252629 !important;
+  }
+
+  /* Fix bg-[#f7f8f8] backgrounds in search palette */
+  .bg-\[\#f7f8f8\].rounded {
+    background-color: #252629 !important;
+  }
+
+  /* Fix Enter badge - invert to white bg with dark text in dark mode */
+  .bg-\[\#08090a\].rounded.text-white {
+    background-color: #ffffff !important;
+    color: #08090a !important;
+  }
+
+  /* Project Overview - Semantic color backgrounds */
+  .bg-\[\#fee2e2\] {
+    background-color: #7f1d1d !important;
+  }
+
+  .bg-\[\#fef3c7\] {
+    background-color: #78350f !important;
+  }
+
+  .bg-\[\#e0f2fe\] {
+    background-color: #0c4a6e !important;
+  }
+
+  /* Project Overview - Semantic text colors */
+  .text-\[\#ef4444\] {
+    color: #fca5a5 !important;
+  }
+
+  .text-\[\#f59e0b\] {
+    color: #fcd34d !important;
+  }
+
+  .text-\[\#0066ff\] {
+    color: #66a3ff !important;
+  }
+
+  .text-\[\#10b981\] {
+    color: #4ade80 !important;
+  }
+}
